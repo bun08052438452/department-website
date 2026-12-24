@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>กิจกรรมและข่าวสาร | แผนกวิชาเทคโนโลยีสารสนเทศ</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">IT</span>
+        <span>
+          แผนกวิชาเทคโนโลยีสารสนเทศ
+          <span class="brand-sub">วิทยาลัยเทคนิคตรัง | โครงการ department-website</span>
+        </span>
+      </a>
+      <nav aria-label="เมนูหลัก">
+        <ul class="nav-links">
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="course.html">หลักสูตร</a></li>
+          <li><a href="activities.html" class="active">กิจกรรม/ข่าว</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>กิจกรรมและข่าวประชาสัมพันธ์</h1>
+        <p>ติดตามข่าวสาร โครงการอบรม การแข่งขันทักษะวิชาชีพ และผลงานของนักศึกษาแผนกวิชาเทคโนโลยีสารสนเทศ</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="group" aria-label="ตัวกรองหมวดหมู่กิจกรรม">
+          <button class="filter-btn active" type="button" data-filter="all">ทั้งหมด</button>
+          <button class="filter-btn" type="button" data-filter="workshop">อบรม</button>
+          <button class="filter-btn" type="button" data-filter="competition">แข่งขัน</button>
+          <button class="filter-btn" type="button" data-filter="news">ข่าวสาร</button>
+        </div>
+
+        <div class="grid-3" id="activity-grid">
+          <article class="card activity-card" data-category="workshop">
+            <div class="card-meta">
+              <span class="pill pill-blue">อบรม</span>
+              <span>ธ.ค. 2569</span>
+            </div>
+            <h3>ปฏิบัติการ Git &amp; GitHub สำหรับทีมพัฒนา</h3>
+            <p>ฝึกใช้งาน Repository, Issues, Branch, Commit, Push และ Pull Request ในรายวิชา 21901-2012</p>
+          </article>
+
+          <article class="card activity-card" data-category="competition">
+            <div class="card-meta">
+              <span class="pill pill-amber">แข่งขัน</span>
+              <span>ม.ค. 2570</span>
+            </div>
+            <h3>แข่งขันทักษะวิชาชีพการพัฒนาเว็บไซต์</h3>
+            <p>คัดเลือกตัวแทนนักศึกษาระดับ ปวช. และ ปวส. ร่วมแข่งขันการออกแบบและพัฒนาเว็บไซต์ประชาสัมพันธ์</p>
+          </article>
+
+          <article class="card activity-card" data-category="news">
+            <div class="card-meta">
+              <span class="pill pill-green">ข่าวสาร</span>
+              <span>ธ.ค. 2569</span>
+            </div>
+            <h3>เปิดรับสมัครนักศึกษาใหม่ ประจำปีการศึกษา 2570</h3>
+            <p>แผนกวิชาเทคโนโลยีสารสนเทศเปิดรับสมัครทั้งระดับ ปวช. และ ปวส. พร้อมเปิดเยี่ยมชมห้องปฏิบัติการ</p>
+          </article>
+
+          <article class="card activity-card" data-category="workshop">
+            <div class="card-meta">
+              <span class="pill pill-blue">อบรม</span>
+              <span>ก.พ. 2570</span>
+            </div>
+            <h3>เวิร์กช็อปความปลอดภัยทางไซเบอร์เบื้องต้น</h3>
+            <p>เรียนรู้การตั้งรหัสผ่านที่ปลอดภัย การป้องกัน Phishing และการดูแลบัญชี GitHub อย่างถูกวิธี</p>
+          </article>
+
+          <article class="card activity-card" data-category="competition">
+            <div class="card-meta">
+              <span class="pill pill-amber">แข่งขัน</span>
+              <span>มี.ค. 2570</span>
+            </div>
+            <h3>ประกวดโครงงานนวัตกรรมนักศึกษา IT Showcase</h3>
+            <p>เวทีนำเสนอโครงงานเว็บไซต์ แอปพลิเคชัน และระบบสารสนเทศของนักศึกษาทุกชั้นปี</p>
+          </article>
+
+          <article class="card activity-card" data-category="news">
+            <div class="card-meta">
+              <span class="pill pill-purple">ข่าวสาร</span>
+              <span>ก.พ. 2570</span>
+            </div>
+            <h3>ตารางเตรียมความพร้อมฝึกประสบการณ์วิชาชีพ</h3>
+            <p>แจ้งกำหนดการปฐมนิเทศและส่งเอกสารสถานประกอบการสำหรับนักศึกษาที่เตรียมออกฝึกงาน</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-heading">
+          <h2>กำหนดการกิจกรรมประจำภาคเรียน</h2>
+          <p>สรุปช่วงเวลากิจกรรมสำคัญของแผนกวิชาเพื่อให้สมาชิกติดตามได้ง่าย</p>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>วันที่ / ช่วงเวลา</th>
+                <th>กิจกรรม</th>
+                <th>สถานที่</th>
+                <th>กลุ่มเป้าหมาย</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>24 ธ.ค. 2569</td>
+                <td>ส่งงานใบงานปฏิบัติการ หน่วยที่ 4 (<code>department-website</code>)</td>
+                <td>ห้องปฏิบัติการ IT / GitHub</td>
+                <td>นักศึกษา ปวช.2</td>
+              </tr>
+              <tr>
+                <td>15 ม.ค. 2570</td>
+                <td>แข่งขันทักษะการพัฒนาเว็บไซต์ระดับแผนก</td>
+                <td>ห้องปฏิบัติการคอมพิวเตอร์ 2</td>
+                <td>ปวช.1 – ปวส.2</td>
+              </tr>
+              <tr>
+                <td>10 ก.พ. 2570</td>
+                <td>อบรม Cybersecurity Awareness</td>
+                <td>ห้องประชุมแผนกวิชา IT</td>
+                <td>นักศึกษาทุกคน</td>
+              </tr>
+              <tr>
+                <td>5 มี.ค. 2570</td>
+                <td>งาน IT Showcase นำเสนอโครงงานประจำปี</td>
+                <td>อาคารเฉลิมพระเกียรติ</td>
+                <td>นักศึกษาและผู้สนใจ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div style="text-align: center; margin-top: 2.2rem;">
+          <a href="index.html" class="btn btn-primary">กลับหน้าแรก</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>แผนกวิชาเทคโนโลยีสารสนเทศ วิทยาลัยเทคนิคตรัง</strong><br>
+        โครงการ <code>department-website</code> • รายวิชา 21901-2012 การพัฒนาระบบร่วมกันด้วยแพลตฟอร์ม
+      </div>
+      <div>
+        <a href="index.html">หน้าแรก</a> •
+        <a href="course.html">หลักสูตร</a> •
+        <a href="activities.html">กิจกรรม/ข่าว</a> •
+        <a href="https://github.com/bun08052438452/department-website" target="_blank" rel="noopener noreferrer">GitHub Repo</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const activityCards = document.querySelectorAll('.activity-card');
+
+    filterButtons.forEach((button) => {
+      button.addEventListener('click', () => {
+        const selected = button.dataset.filter;
+
+        filterButtons.forEach((btn) => btn.classList.remove('active'));
+        button.classList.add('active');
+
+        activityCards.forEach((card) => {
+          const matches = selected === 'all' || card.dataset.category === selected;
+          card.classList.toggle('hidden', !matches);
+        });
+      });
+    });
+  </script>
+</body>
+</html>
