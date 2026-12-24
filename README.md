@@ -21,12 +21,13 @@
 
 | สมาชิก | ชื่อ-นามสกุล / บัญชี GitHub | งานที่รับผิดชอบ | Branch | ไฟล์หลัก |
 | :---: | :--- | :--- | :--- | :--- |
-| สมาชิก 1 | `Buntawe-suksen-68201050010` (`@bun08052438452`) | หัวหน้าทีม / หน้าแรก | `feature-home` | `index.html`, `css/style.css` |
-| สมาชิก 2 | นายธีรภัทร วัฒนา *(ตัวอย่าง — แก้ไขได้)* | หน้าแนะนำหลักสูตร | `feature-course` | `course.html` |
-| สมาชิก 3 | นางสาวณัฐธิดา ศรีสุข *(ตัวอย่าง — แก้ไขได้)* | หน้ากิจกรรมและข่าวสาร | `feature-activities` | `activities.html` |
-| สมาชิก 4 | นายกิตติพงศ์ ใจดี *(ตัวอย่าง — แก้ไขได้)* | ทดสอบเว็บไซต์และ README | `test-website` | `README.md`, `TESTING.md` |
+| สมาชิก 1 | บุญทวี สุขเสน (`Buntawe-suksen-68201050010` / `@bun08052438452`) | หัวหน้าทีม / ออกแบบและพัฒนาหน้าแรกและสไตล์ชีตกลาง | `feature-home` | `index.html`, `css/style.css` |
+| สมาชิก 2 | นายศุภณัฐ นาคฤทธิ์ | พัฒนาหน้าแนะนำหลักสูตร รายวิชา และแนวทางประกอบอาชีพ | `feature-course` | `course.html` |
+| สมาชิก 3 | พราวพรรณราย วุ่นแสง | พัฒนาหน้ากิจกรรม ข่าวประชาสัมพันธ์ และตัวกรองหมวดหมู่ | `feature-activities` | `activities.html` |
+| สมาชิก 4 | สุขณัฏฐา รักตะสิงห์ | ทดสอบเว็บไซต์ ตรวจสอบลิงก์ และจัดทำรายงานผลการทดสอบ | `test-website` | `TESTING.md` |
+| สมาชิก 5 | ชาคริต ชูชุมศรี | จัดทำเอกสารโครงการ `README.md` ตรวจสอบ Pull Request และรวบรวมหลักฐานส่งงาน | `docs-readme` | `README.md` |
 
-> **หมายเหตุ:** หากส่งเป็นงานกลุ่มจริง สามารถแก้ไขชื่อ-นามสกุลของสมาชิก 2–4 ใน `README.md` และ `index.html` พร้อมเพิ่มบัญชี GitHub ของเพื่อนในทีมผ่าน **Settings → Collaborators** ได้ทันที
+> **หมายเหตุ:** สมาชิก 2–5 สามารถแจ้งบัญชี GitHub เพื่อเพิ่มเป็น Collaborators ในหน้า **Settings → Collaborators** ได้ทันที
 
 ---
 
@@ -81,11 +82,12 @@ python -m http.server 8000
 
 ## 6. การจัดการ Issues และ Pull Requests
 
-โครงการแบ่งงานออกเป็น **4 Issues** และส่งงานผ่าน **4 Pull Requests** จากแต่ละ Branch เข้าสู่ `main`:
-- **Issue #1 / `feature-home`** → พัฒนา `index.html` และ `css/style.css`
-- **Issue #2 / `feature-course`** → พัฒนา `course.html`
-- **Issue #3 / `feature-activities`** → พัฒนา `activities.html` พร้อมตัวกรองหมวดหมู่
-- **Issue #4 / `test-website`** → ทดสอบเว็บไซต์ จัดทำ `TESTING.md` และปรับปรุง `README.md`
+โครงการแบ่งงานออกเป็น **5 Issues** และส่งงานผ่าน **5 Pull Requests** จากแต่ละ Branch เข้าสู่ `main`:
+- **Issue #1 / `feature-home`** (บุญทวี สุขเสน) → พัฒนา `index.html` และ `css/style.css`
+- **Issue #2 / `feature-course`** (นายศุภณัฐ นาคฤทธิ์) → พัฒนา `course.html`
+- **Issue #3 / `feature-activities`** (พราวพรรณราย วุ่นแสง) → พัฒนา `activities.html` พร้อมตัวกรองหมวดหมู่
+- **Issue #4 / `test-website`** (สุขณัฏฐา รักตะสิงห์) → ทดสอบเว็บไซต์และจัดทำรายงานผล `TESTING.md`
+- **Issue #9 / `docs-readme`** (ชาคริต ชูชุมศรี) → จัดทำ/ปรับปรุง `README.md` อัปเดตรายชื่อทีม 5 คน และรวบรวมหลักฐานส่งงาน
 
 ---
 
@@ -111,7 +113,7 @@ python -m http.server 8000
 ## 8. รายการเช็กลิสต์ชิ้นงานที่ต้องส่งตามใบงาน
 - [x] ลิงก์ Repository ของโครงการ `department-website`
 - [x] `README.md` อธิบายโครงการ วิธีเปิดใช้งาน สมาชิก และสรุปปัญหาที่พบ
-- [x] Issues อย่างน้อย 4 รายการ พร้อมผู้รับผิดชอบ
-- [x] Branch ของสมาชิกแต่ละคน (`feature-home`, `feature-course`, `feature-activities`, `test-website`) และ Commit
-- [x] Pull Request อย่างน้อย 1 รายการ (โครงการนี้ทำครบ 4 รายการ) พร้อมหลักฐานการตรวจสอบและ Merge
+- [x] Issues อย่างน้อย 4 รายการ พร้อมผู้รับผิดชอบ (ทำครบ 5 รายการตามจำนวนสมาชิก)
+- [x] Branch ของสมาชิกแต่ละคน (`feature-home`, `feature-course`, `feature-activities`, `test-website`, `docs-readme`) และ Commit
+- [x] Pull Request อย่างน้อย 1 รายการ (โครงการนี้ทำครบ 5 รายการ) พร้อมหลักฐานการตรวจสอบและ Merge
 - [ ] ภาพหน้าจอ Repository, Issues, Branch/Commit, Pull Request และเว็บไซต์ที่ทดสอบแล้ว *(จับภาพเพิ่มเติมเพื่อแนบส่งครู)*
