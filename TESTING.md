@@ -1,6 +1,6 @@
 # รายงานผลการทดสอบเว็บไซต์ (TESTING.md)
 
-เอกสารนี้จัดทำโดย **สมาชิก 4** บน Branch `test-website` เพื่อตรวจสอบความถูกต้องของเว็บไซต์ `department-website` ก่อนและหลังรวมเข้าสู่ Branch `main`
+เอกสารนี้จัดทำโดย **สมาชิก 4 (สุขณัฏฐา รักตะสิงห์)** บน Branch `test-website` เพื่อตรวจสอบความถูกต้องของเว็บไซต์ `department-website` ก่อนและหลังรวมเข้าสู่ Branch `main`
 
 ## 1. ขอบเขตการทดสอบ
 - ตรวจสอบโครงสร้างไฟล์ HTML และ CSS (`index.html`, `course.html`, `activities.html`, `css/style.css`)
@@ -25,11 +25,11 @@
 
 ## 3. การตรวจสอบกระบวนการ Git & GitHub
 - มี Repository `department-website` พร้อมไฟล์ `README.md`
-- มี Issues 4 รายการ แบ่งหน้าที่ครบทั้ง 4 บทบาท
-- แยกพัฒนา 4 Branch: `feature-home`, `feature-course`, `feature-activities`, `test-website`
+- มี Issues 5 รายการ แบ่งหน้าที่ครบทั้ง 5 บทบาท
+- แยกพัฒนา 5 Branch: `feature-home`, `feature-course`, `feature-activities`, `test-website`, `docs-readme`
 - เปิด Pull Request และตรวจสอบโค้ดก่อน Merge เข้าสู่ Branch `main`
 - คงเหลือ Branch ของแต่ละส่วนงานไว้เป็นหลักฐานการทำงานของทีม
 
 ## 4. ข้อเสนอแนะเพิ่มเติม
-- สามารถแก้ไขชื่อสมาชิก 2–4 ในตารางทีมให้เป็นชื่อเพื่อนร่วมทีมจริง และเชิญเป็น Collaborators บน GitHub ได้ในหน้า Settings → Collaborators
+- สามารถเพิ่มบัญชี GitHub ของสมาชิก 2–5 (นายศุภณัฐ นาคฤทธิ์, พราวพรรณราย วุ่นแสง, สุขณัฏฐา รักตะสิงห์, ชาคริต ชูชุมศรี) เป็น Collaborators บน GitHub ได้ในหน้า Settings → Collaborators
 - สามารถเปิดใช้งาน **GitHub Pages** (Settings → Pages → Branch `main` / root) เพื่อเผยแพร่เว็บไซต์ออนไลน์จริงได้ทันที
